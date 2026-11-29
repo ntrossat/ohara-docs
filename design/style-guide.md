@@ -1,5 +1,5 @@
 ---
-verified: 2026-11-25
+verified: 2026-11-29
 ---
 
 
@@ -26,7 +26,10 @@ Ohara has one light theme.
 | `--faint` | `#8A8A93` | Borders on hover. Never small text |
 | `--clay` | `#FF6B1A` | The orange accent: the main button, current state, status dots |
 | `--clay-hover` | `#FF8A45` | Primary buttons on hover |
-| `--clay-soft` | `#FFE4D4` | Selected text |
+| `--clay-soft` | `#FFE4D4` | Selected text and soft accent fills |
+| `--clay-tint` | `#FFF5EE` | Blocks a change adds |
+| `--clay-line` | `#FFD9C2` | Border of the blocks a change adds |
+| `--clay-ink` | `#9A3412` | Text on `--clay-soft` |
 | `--link` | `#C2410C` | Links in body text, code keywords, and other small accent text |
 | `--on-clay` | `#18181B` | Text and icons on an orange fill |
 | `--error` | `#B91C1C` | Error messages |
@@ -42,14 +45,18 @@ All text pairs meet WCAG AA:
 | `--text` | `--soft` | 7.0:1 |
 | `--muted` | `--bg` | 6.0:1 |
 | `--muted` | `--tint` | 5.7:1 |
+| `--muted` | `--soft` | 5.4:1 |
 | `--link` | `--bg` | 5.2:1 |
 | `--link` | `--tint` | 5.0:1 |
 | `--error` | `--bg` | 6.5:1 |
 | `--on-clay` | `--clay` | 6.2:1 |
+| `--clay-ink` | `--clay-soft` | 6.0:1 |
 
-`--clay` on `--bg` is 2.8:1, so it never carries text: use it for fills, dots, bars, and focus outlines.
+`--clay` on `--bg` is 2.8:1 and `--faint` on `--bg` is 3.4:1: never use either for text. Use `--clay` for fills, dots, bars, and focus outlines.
 
 ## Typography
+
+Two typefaces: Geist (`--sans`) for text and interface, and Geist Mono (`--mono`) for code and labels.
 
 | Style | Font | Size | Weight | Line height | Letter spacing |
 |---|---|---|---|---|---|
@@ -77,9 +84,9 @@ A 4px base. Use these steps: 4, 8, 12, 16, 20, 24, 32, 40, 48, 56, 64, 96.
 
 | Context | Value |
 |---|---|
-| Space after H1 and lead | 40px |
-| Space before a block (code, list, quote) | 20px |
-| Space after a block | 40px |
+| Space after the lead | 40px |
+| Space before a quote | 20px |
+| Space after a block (code, quote) | 40px |
 | Page gutter, desktop | 64px |
 | Page gutter, phone | 20px |
 | Gap between menu items | 0 (8px vertical padding each) |
@@ -96,7 +103,7 @@ A 4px base. Use these steps: 4, 8, 12, 16, 20, 24, 32, 40, 48, 56, 64, 96.
 | Inline code | 6px |
 | Dots and avatars | 50% |
 
-- One shadow, `--shadow-card`, lifts the sign-in card. Everything else is flat: hierarchy comes from `--tint` and `--soft` surfaces and 1px `--line` borders. No gradients.
+- One shadow, `--shadow-card`, lifts cards: the sign-in card, and a change to review. Everything else is flat: hierarchy comes from `--tint` and `--soft` surfaces and 1px `--line` borders. No gradients.
 - Orange dots (8px) mark state: a code block's language, a status line.
 
 ## Layout
@@ -112,7 +119,7 @@ Under 860px, the menu moves behind a button in the top bar.
 
 ## Motion
 
-Motion only answers an action: opening the menu, copying code. Keep it short (150–250ms, ease-out) and respect `prefers-reduced-motion`.
+Motion only answers an action: opening the menu, copying code. Keep it short (200ms, ease-out) and respect `prefers-reduced-motion`.
 
 ## Accessibility
 
