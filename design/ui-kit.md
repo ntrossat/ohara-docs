@@ -1,6 +1,7 @@
 ---
-verified: 2026-10-09
+verified: 2026-11-29
 ---
+
 
 # UI kit
 
@@ -47,6 +48,13 @@ Shows which repository the docs come from.
 - Value in JetBrains Mono 14px, `--ink`. Placeholder in `--muted`.
 - Label above it: Manrope 14px 600, 8px gap.
 - Focus: a 2px `--clay` outline with a 2px offset, as for every element.
+
+### Command
+
+A command to copy, in a setup step.
+
+- `--bg-2` panel, `--border`, radius `--radius-panel`, padding 16px 20px.
+- JetBrains Mono 14px, `--ink`. A long command wraps.
 
 ### Repository list
 
@@ -167,6 +175,11 @@ Shown on first launch. Two columns: on the left the status line `first launch`, 
 - **02 Choose the docs repository:** once the app is installed, the repository list, then a primary "Use this repository" button and a secondary "Change repositories on GitHub" button.
 
 Mockup: [`Setup.dc.html`](mockups/Setup.dc.html).
+
+Once the docs repository is chosen, setup ends on a second page with the same layout: the status line `docs connected`, the headline "Connect your coding assistant" and one sentence on what assistants do. On the right, two steps, both current:
+
+- **01 Add Ohara to your assistant:** one sentence, then the command that adds Ohara's MCP server to Claude Code.
+- **02 Set up each project:** one sentence, the `/ohara:init` command, then a primary "Open the docs" button.
 
 ### Empty and error states
 
