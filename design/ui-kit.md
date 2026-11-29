@@ -1,6 +1,7 @@
 ---
-verified: 2026-10-09
+verified: 2026-11-29
 ---
+
 
 # UI kit
 
@@ -87,6 +88,15 @@ On a phone, every menu row is at least 44px tall.
 
 JetBrains Mono 12px, lowercase, segments joined by ` / `. Parents are `--muted` links. The current page is `--ink`.
 
+### Page notice
+
+Says what a reader should know before trusting a page. Sits at the top of the content, under the breadcrumb, and only when it has something to say.
+
+- Panel with a 1px `--clay-line` border, `--clay-tint` fill, radius `--radius-panel`, padding 16px 20px, 32px before the page's H1.
+- One line per fact, 14px, 8px apart. Each starts with what it is in `--ink` weight 600, then the detail in `--text`.
+- A change waiting for review: "A change to this page is waiting for review:", then the change's title as a link to it.
+- A stale page: "This page may be out of date:", then the reason. A code change's address becomes a link, "see the change".
+
 ### Code block
 
 - `--bg-2` panel, `--border`, radius `--radius-panel`.
@@ -143,7 +153,7 @@ See the [brand guidelines](brand.md#logo). In the top bar the mark is 30px with 
 |---|---|
 | Top bar | Logo, repository chip, then avatar, login and "Sign out" on the right. 72px tall, `--border` below |
 | Menu | Search, "Overview", then one foldable group per folder. 280px, `--border` on the right |
-| Content | Breadcrumb, H1, lead, page body, then "suggest a change on GitHub" and previous and next page links. Fills the rest of the page frame, padding 48px 64px |
+| Content | Breadcrumb, the page notice when the page has one, H1, lead, page body, then "suggest a change on GitHub" and previous and next page links. Fills the rest of the page frame, padding 48px 64px |
 
 On a phone the menu opens from a button in the top bar, covers the page and stops it from scrolling. Mockups: [`Main.dc.html`](mockups/Main.dc.html), [`Mobile.dc.html`](mockups/Mobile.dc.html).
 
