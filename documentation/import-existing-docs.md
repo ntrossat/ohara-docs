@@ -69,4 +69,4 @@ The assistant reads each source again, compares it with the page, and opens pull
 
 ## Next
 
-- Reference: [Team workflow](../apps/ohara/use/team-workflow.md)
+- Reference: [Team workflow](../repositories/ohara/use/team-workflow.md)
