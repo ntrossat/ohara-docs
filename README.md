@@ -1,18 +1,17 @@
 ---
-verified: 2026-11-26
+verified: 2026-11-29
 ---
+
 
 # Ohara - The Tree of Knowledge
 
-**One central place for all enterprise knowledge.**
+**Write your docs your way. Ohara handles the rest.**
 
 AI keeps your docs up to date. You approve every change.
 
-**Decide once. Every agent, developer, and project follows it in minutes.**
-
 ![The Ohara flow](resources/ohara-flow.mp4)
 
-**Ohara keeps your docs and engineering rules in one place, for your team and for your AI assistants.** Your team reads them on a website, and asks questions or proposes updates from any chat or agent. Your coding assistants follow the approved rules when they write code, and propose a doc update each time they change the code.
+**Ohara is one source of truth for your company's documentation, kept up to date without effort.** AI agents import your docs from Confluence, Jira, Google Drive, or Markdown into one GitHub repository, and keep them in sync with your sources, through an approval workflow. Ohara serves them to your team on a website, and to your agents over MCP.
 
 Ohara is open source. It runs on your own servers, and your docs stay in your GitHub repository.
 
@@ -20,9 +19,9 @@ Ohara is open source. It runs on your own servers, and your docs stay in your Gi
 
 ## Why teams use Ohara
 
-- **Decisions reach the code in minutes.** Write an architecture or product rule once, and merge it. Every assistant, in every project, follows it on its next task: they read the rules from Ohara, not from copies in each repository.
-- **Every doc and rule lives in one place.** Ohara imports what you already have.
+- **Every doc and rule lives in one place.** AI agents import what you already have.
 - **The assistant updates the docs in the same change as the code.** Ohara flags the pages that fall behind.
+- **Decisions reach the code in minutes.** Write an architecture or product rule once, and merge it. Every assistant, in every project, follows it on its next task: they read the rules from Ohara, not from copies in each repository.
 
 ## Quick setup
 
@@ -42,6 +41,10 @@ Ohara is open source. It runs on your own servers, and your docs stay in your Gi
    ```
 
 See [Install](repositories/ohara/install/README.md) for HTTPS, local runs, and the GitHub App's permissions.
+
+## Hosted
+
+Ohara is free to self-host, any day. Hosted, we run it for you, with nothing to install: sign in with GitHub, name your library, and install the GitHub App. It runs in the United States, Europe, or Asia, at one price for the whole team, with no fees per user or per reader. Access is by invitation: join the waitlist at [oharadocs.com](https://oharadocs.com) and see the [pricing](https://oharadocs.com/pricing).
 
 ## Authentication
 

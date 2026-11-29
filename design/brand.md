@@ -1,5 +1,5 @@
 ---
-verified: 2026-11-25
+verified: 2026-11-29
 ---
 
 
@@ -7,9 +7,9 @@ verified: 2026-11-25
 
 ## Name
 
-**Ohara**: one central place for all enterprise knowledge. Write it with one capital: Ohara.
+**Ohara**: one source of truth for your company's documentation. Write it with one capital: Ohara.
 
-Tagline: **One central place for all enterprise knowledge.**
+Tagline: **Write your docs your way. Ohara handles the rest.**
 
 Principle: **AI keeps your docs up to date. You approve every change.**
 
