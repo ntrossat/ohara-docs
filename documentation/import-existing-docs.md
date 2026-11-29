@@ -1,6 +1,7 @@
 ---
-verified: 2026-11-26
+verified: 2026-11-29
 ---
+
 
 # Import existing docs
 
@@ -51,6 +52,14 @@ In Claude Code, run `/ohara:ingest`, then:
 ### A web page
 
 > Import the API style guide at https://wiki.acme.com/api-style into `guidelines/api.md`.
+
+## Keep imported pages up to date
+
+Each imported page keeps the link of its source in its front matter, as `origin`. When the sources change, ask the assistant to refresh:
+
+> Refresh the pages imported into Ohara from their sources.
+
+The assistant reads each source again, compares it with the page, and opens pull requests for what changed. It doesn't wait for a plan to be approved: you review the pull requests. It needs the same access to the sources as the import.
 
 ## Tips
 
