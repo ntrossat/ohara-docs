@@ -64,6 +64,8 @@ A single choice among repositories.
 - A 15px search icon, then the input in Geist 14px. Placeholder "Search docs" in `--muted`.
 - A `⌘K` hint (`Ctrl K` off Mac) in Geist Mono 11px, hidden on a phone. The shortcut focuses the field, Escape clears it.
 - Typing filters the menu by page title and keeps the folders that lead to each match.
+- Once typing pauses, the pages that match by their text and not their title follow, under an "In the text" label in JetBrains Mono 13px, `--muted`. Each is a menu item: the page title, then up to two lines of the matching text in Manrope 13px, `--muted`. Opening one clears the search.
+- With no match by title or text: "No pages match “query”" in Manrope 14px, `--muted`.
 
 ### Menu item
 
@@ -222,10 +224,10 @@ The open pull requests of the docs repository, in the docs reader's content regi
 
 One pull request, at `/-/changes/<number>`.
 
-- Breadcrumb `changes / #482`, the pull request's title as H1, then one row: a 32px avatar with the proposer's initial and "Proposed by **`<login>`** · `<date>`" ("Draft, proposed by" for a draft), a chip with the number of pages, and on the right a key of the two marks, "removed" and "added", when a page is changed.
+- Breadcrumb `changes / #482`, the pull request's title as H1, then one row: a 32px avatar with the proposer's initial and "Proposed by **`<login>`** · `<date>`" ("Draft, proposed by" for a draft), a chip with the number of pages, and on the right a key of the two marks, "removed" and "added", when a page is changed. The agent's name follows the login when the change came through a coding assistant: "Proposed by **ada** with Claude Code".
 - The change note with the pull request's description, when it has one.
 - One change card per file.
-- The approval bar. Its primary button is "Approve change", with a check icon. While the approval is sent, it is disabled and says "Approving…".
+- The approval bar. A secondary "See the code in api #482" button comes before "View on GitHub", only when the change comes with a code pull request. Its primary button is "Approve change", with a check icon. While the approval is sent, it is disabled and says "Approving…".
 - A visitor who isn't signed in gets "Sign in to approve" as the primary button. A signed-in user without write access, or a draft, gets no primary button, and the bar's sentence says why.
 - Once approved, a notice replaces the bar: "Approved and merged. The docs update in a moment.", with a link to the other changes. A change already merged or closed shows a notice in the same place.
 
