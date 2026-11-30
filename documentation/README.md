@@ -1,9 +1,9 @@
 ---
-order: 2
+order: 1
 verified: 2026-11-30
 ---
 
-# Documentation
+# Guides
 
 Step-by-step guides to set up Ohara and use it every day.
 
