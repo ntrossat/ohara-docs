@@ -62,6 +62,22 @@ Each imported page keeps the link of its source in its front matter, as `origin`
 
 The assistant reads each source again, compares it with the page, and opens pull requests for what changed. It doesn't wait for a plan to be approved: you review the pull requests. It needs the same access to the sources as the import.
 
+### Refresh on a schedule
+
+In Claude, a scheduled task runs the refresh for you, even when your computer is off. It needs a paid plan, and Ohara and the source tools connected as connectors: see [Connect a chat app](configure-your-ai-assistant.md).
+
+1. Click **Scheduled** in the sidebar, then **New task**, then **Set up manually**.
+2. Name the task, such as `Refresh Ohara docs`.
+3. Enter the prompt:
+
+   > Refresh the pages imported into Ohara from their sources. Open one pull request per folder, and change nothing when a source hasn't changed.
+
+4. Choose how often it runs, such as **Weekly**, and click **Save**.
+
+Each run opens pull requests for what changed, and you review them under **Changes** as usual. A run that finds no change opens none.
+
+Set the tools of the Ohara connector and of the source connectors to always allow: a run stops at a tool that asks for confirmation.
+
 ## Tips
 
 - **Start small.** Import one space or folder, check the result, then do the next.
