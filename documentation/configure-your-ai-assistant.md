@@ -1,10 +1,11 @@
 ---
-verified: 2026-11-26
+order: 4
+verified: 2026-11-30
 ---
 
-# Configure your AI assistant
+# Connect a chat app
 
-Connect Ohara to claude.ai, ChatGPT, or any chat app that supports MCP connectors. Then ask about your docs and rules in plain language, propose changes, and import docs from other tools.
+Connect Ohara to claude.ai, ChatGPT, or any chat app that supports MCP connectors. Then ask about your docs and guidelines in plain language, propose changes, and import docs from other tools.
 
 Every chat app uses the same address: `OHARA_URL/mcp`, such as `https://docs.acme.com/mcp`.
 
@@ -12,7 +13,7 @@ Every chat app uses the same address: `OHARA_URL/mcp`, such as `https://docs.acm
 
 On a Team or Enterprise plan, an owner adds Ohara once:
 
-1. Open **Admin settings → Connectors**.
+1. Open **Admin settings › Connectors**.
 2. Click **Add custom connector**.
 3. Name it `Ohara`, set the URL to `OHARA_URL/mcp`, and click **Continue** once the server is found.
 
@@ -24,15 +25,15 @@ On a Team or Enterprise plan, an owner adds Ohara once:
 
 Then each user connects:
 
-1. Open **Settings → Connectors**.
+1. Open **Settings › Connectors**.
 2. Click **Connect** next to Ohara.
 3. Sign in with GitHub, then click **Approve** on Ohara's page.
 
-On a Pro or Max plan, open **Settings → Connectors → Add custom connector** and use the same name and URL.
+On a Pro or Max plan, open **Settings › Connectors › Add custom connector** and use the same name and URL.
 
 ## Connect ChatGPT
 
-1. Open **Settings → Apps & Connectors** and turn on developer mode.
+1. Open **Settings › Apps & Connectors** and turn on developer mode.
 2. Add a connector named `Ohara` with the URL `OHARA_URL/mcp`.
 3. Sign in with GitHub, then click **Approve** on Ohara's page.
 
