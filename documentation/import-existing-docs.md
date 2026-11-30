@@ -62,21 +62,22 @@ Each imported page keeps the link of its source in its front matter, as `origin`
 
 The assistant reads each source again, compares it with the page, and opens pull requests for what changed. It doesn't wait for a plan to be approved: you review the pull requests. It needs the same access to the sources as the import.
 
-### Refresh on a schedule
+### Sync on a schedule
 
-In Claude, a scheduled task runs the refresh for you, even when your computer is off. It needs a paid plan, and Ohara and the source tools connected as connectors: see [Connect a chat app](configure-your-ai-assistant.md).
+In Claude, a scheduled task keeps a source in sync for you, even when your computer is off. It needs a paid plan, and Ohara and the source tool connected as connectors: see [Connect a chat app](configure-your-ai-assistant.md).
 
 1. Click **Scheduled** in the sidebar, then **New task**, then **Set up manually**.
-2. Name the task, such as `Refresh Ohara docs`.
-3. Enter the prompt:
+2. Name the task, such as `Sync the guidelines from Google Drive`.
+3. Enter the prompt, with your source and your folder:
 
-   > Refresh the pages imported into Ohara from their sources. Open one pull request per folder, and change nothing when a source hasn't changed.
+   > Sync the "Guidelines" folder of Google Drive with `guidelines/` in Ohara. Import the documents that are new, update the pages whose document changed, and list the pages whose document is gone. Open one pull request, and none when nothing changed.
 
 4. Choose how often it runs, such as **Weekly**, and click **Save**.
 
-Each run opens pull requests for what changed, and you review them under **Changes** as usual. A run that finds no change opens none.
+Each run opens a pull request for what changed, and you review it under **Changes** as usual. Pages whose document is gone are listed in its description, not deleted: you decide.
 
-Set the tools of the Ohara connector and of the source connectors to always allow: a run stops at a tool that asks for confirmation.
+- **One task per source.** For a second source, such as the Engineering space of Confluence, create a second task.
+- **Allow the tools.** Set the tools of the Ohara connector and of the source connector to always allow: a run stops at a tool that asks for confirmation.
 
 ## Tips
 
