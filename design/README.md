@@ -1,3 +1,8 @@
+---
+order: 4
+verified: 2026-11-30
+---
+
 # Design
 
 Everything that defines how Ohara looks and sounds.
@@ -13,14 +18,14 @@ Everything that defines how Ohara looks and sounds.
 | [`tokens.css`](tokens.css) | The design tokens as CSS custom properties, ready to import |
 | [`logo.svg`](../resources/logo.svg) | The logo mark |
 | [`logo-wordmark.svg`](../resources/logo-wordmark.svg) | The logo mark with the Ohara wordmark |
-| [`mockups/`](mockups/) | Source files of the [Ohara Docs UI canvas](https://claude.ai/artifact/PoJSvY99xuGqMwVNbUxZtC) |
+| [`mockups/`](https://github.com/ntrossat/ohara-docs/tree/main/design/mockups) | Source files of the [Ohara Docs UI canvas](https://claude.ai/artifact/PoJSvY99xuGqMwVNbUxZtC) |
 
-The mockup files are design components for the canvas editor, so they don't render on their own in a browser.
+The mockup files are design components for the canvas editor, so they don't render on their own in a browser: the links open them on GitHub. They show the earlier dark look, from before the [brand](brand.md)'s white and orange.
 
 | Mockup | Screen |
 |---|---|
-| [`Main.dc.html`](mockups/Main.dc.html) | Docs reader, desktop |
-| [`Mobile.dc.html`](mockups/Mobile.dc.html) | Docs reader, phone |
-| [`SignIn.dc.html`](mockups/SignIn.dc.html) | Sign in |
-| [`Setup.dc.html`](mockups/Setup.dc.html) | Setup |
-| [`canvas.json`](mockups/canvas.json) | Canvas layout |
+| [`Main.dc.html`](https://github.com/ntrossat/ohara-docs/blob/main/design/mockups/Main.dc.html) | Docs reader, desktop |
+| [`Mobile.dc.html`](https://github.com/ntrossat/ohara-docs/blob/main/design/mockups/Mobile.dc.html) | Docs reader, phone |
+| [`SignIn.dc.html`](https://github.com/ntrossat/ohara-docs/blob/main/design/mockups/SignIn.dc.html) | Sign in |
+| [`Setup.dc.html`](https://github.com/ntrossat/ohara-docs/blob/main/design/mockups/Setup.dc.html) | Setup |
+| [`canvas.json`](https://github.com/ntrossat/ohara-docs/blob/main/design/mockups/canvas.json) | Canvas layout |
