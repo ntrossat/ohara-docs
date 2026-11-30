@@ -1,5 +1,6 @@
 ---
-verified: 2026-11-29
+order: 1
+verified: 2026-11-30
 ---
 
 
@@ -15,15 +16,18 @@ Ohara runs as one Docker container. Setup takes about five minutes and happens i
 
 ## Start Ohara
 
-1. Get the code:
+1. Download the Compose file, which runs the published image:
 
    ```bash
-   git clone https://github.com/ntrossat/ohara.git
-   cd ohara
-   cp .env.example .env
+   curl -fsSLO https://raw.githubusercontent.com/ntrossat/ohara/main/compose.yml
    ```
 
-2. In `.env`, set `OHARA_URL` to the address people will use to open Ohara, such as `https://docs.acme.com`. It is the only setting.
+2. Set the address people will use to open Ohara, in a `.env` file next to `compose.yml`. It is the only setting:
+
+   ```bash
+   echo "OHARA_URL=https://docs.acme.com" > .env
+   ```
+
 3. Start it:
 
    ```bash
@@ -43,19 +47,19 @@ The app is private: only the account that created it can install it.
 
 ## Try it on your computer
 
-Set `OHARA_URL=http://localhost:8000` to try Ohara before you deploy it.
+Skip the `.env` file to try Ohara at `http://localhost:8000` before you deploy it.
 
 | Feature | On your computer |
 |---|---|
 | Website and setup | Works |
-| Sign-in for coding agents | Works |
+| Sign-in for coding assistants | Works |
 | Updates after a merge | GitHub can't reach your computer, so Ohara asks GitHub for new commits: the docs update within 5 minutes |
 | Flags when code changes | Work, within 5 minutes |
 
-To move to a real address later, start over with `make init`, which removes the data and creates a new app. Delete the old app on GitHub by hand.
+To move to a real address later, start over: delete the old app on GitHub, run `docker compose down -v`, set the new `OHARA_URL` in `.env`, and run `docker compose up -d`. Setup then creates a new app.
 
 ## Next
 
 - [Deploy to production](deploy.md)
-- [Connect your coding agent](connect-your-coding-agent.md)
+- [Connect your coding assistant](connect-your-coding-agent.md)
 - Reference: [Install](../repositories/ohara/install/README.md)
