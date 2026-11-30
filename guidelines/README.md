@@ -1,10 +1,11 @@
 ---
-verified: 2026-10-07
+order: 3
+verified: 2026-11-30
 ---
 
 # Guidelines
 
-The engineering rules every project follows. Coding assistants read them before planning a change, and `/ohara:review` checks a project against them.
+The engineering guidelines every project follows. Coding assistants read them before planning a change, and `/ohara:review` checks a project against them.
 
 | Page | What it covers |
 |---|---|
