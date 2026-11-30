@@ -1,5 +1,5 @@
 ---
-verified: 2026-11-29
+verified: 2026-11-30
 ---
 
 
@@ -44,7 +44,7 @@ See [Install](repositories/ohara/install/README.md) for HTTPS, local runs, and t
 
 ## Hosted
 
-Ohara is free to self-host, any day. Hosted, we run it for you, with nothing to install: sign in with GitHub, name your library, and install the GitHub App. It runs in the United States, Europe, or Asia, at one price for the whole team, with no fees per user or per reader. Access is by invitation: join the waitlist at [oharadocs.com](https://oharadocs.com) and see the [pricing](https://oharadocs.com/pricing).
+Ohara is free to self-host, any day. Hosted, we run it for you, with nothing to install: sign in with GitHub, name your library, subscribe, and install the GitHub App. It runs in the United States, Europe, or Asia, at one price for the whole team, with no fees per user or per reader. Get started at [oharadocs.com](https://oharadocs.com) and see the [pricing](https://oharadocs.com/pricing).
 
 ## Authentication
 
