@@ -1,5 +1,5 @@
 ---
-verified: 2026-10-07
+verified: 2026-11-30
 ---
 
 
@@ -7,8 +7,9 @@ verified: 2026-10-07
 
 ## Branches and pull requests
 
-- Never work on `main`. Create a branch before the first change.
+- Never work on `main`. Create a branch before the first change, named after its type and subject: `feat/page-freshness`, `fix/cookie-path`, `docs/install-guide`.
 - Every change merges into `main` through a pull request, reviewed by a human.
+- Keep a pull request to one topic. A second topic gets its own branch.
 
 ## Commits
 
