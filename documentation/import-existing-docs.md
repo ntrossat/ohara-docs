@@ -1,11 +1,12 @@
 ---
-verified: 2026-11-29
+order: 5
+verified: 2026-11-30
 ---
 
 
 # Import existing docs
 
-Bring the docs you already have into Ohara, from Confluence, Jira, Google Drive, GitHub, files, or web pages. The assistant does the work. You approve the plan and review every page before it merges.
+Bring the docs you already have into Ohara, from Confluence, Jira, Google Drive, or Markdown: files, another GitHub repository, or a web page. The assistant does the work. You approve the plan and review every page before it merges.
 
 ## Before you start
 
@@ -23,7 +24,7 @@ Bring the docs you already have into Ohara, from Confluence, Jira, Google Drive,
 ## Start an import
 
 - **In Claude Code:** run `/ohara:ingest`, then name the sources.
-- **In claude.ai, ChatGPT, or another chat app:** turn Ohara on in the chat, then ask in plain language. See [Configure your AI assistant](configure-your-ai-assistant.md) to connect it.
+- **In claude.ai, ChatGPT, or another chat app:** turn Ohara on in the chat, then ask in plain language. See [Connect a chat app](configure-your-ai-assistant.md) to connect it.
 
 ## Examples
 
@@ -65,7 +66,7 @@ The assistant reads each source again, compares it with the page, and opens pull
 
 - **Start small.** Import one space or folder, check the result, then do the next.
 - **Name the target folder,** such as `guidelines/` or `onboarding/`, so pages land where people look for them.
-- **Keep project docs with the code.** Docs about one code repository belong in its `docs/` folder, listed in `.ohara.yml`, not in an import. See [Connect your coding agent](connect-your-coding-agent.md#set-up-each-project).
+- **Keep project docs with the code.** Docs about one code repository belong in its `docs/` folder, listed in `.ohara.yml`, not in an import. See [Connect your coding assistant](connect-your-coding-agent.md#set-up-each-project).
 
 ## Next
 

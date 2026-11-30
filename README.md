@@ -19,9 +19,9 @@ Ohara is open source. It runs on your own servers, and your docs stay in your Gi
 
 ## Why teams use Ohara
 
-- **Every doc and rule lives in one place.** AI agents import what you already have.
+- **Every doc and guideline lives in one place.** AI agents import what you already have.
 - **The assistant updates the docs in the same change as the code.** Ohara flags the pages that fall behind.
-- **Decisions reach the code in minutes.** Write an architecture or product rule once, and merge it. Every assistant, in every project, follows it on its next task: they read the rules from Ohara, not from copies in each repository.
+- **Decisions reach the code in minutes.** Write an architecture or product guideline once, and merge it. Every assistant, in every project, follows it on its next task: they read the guidelines from Ohara, not from copies in each repository.
 
 ## Quick setup
 
@@ -65,9 +65,9 @@ The same rules apply on the website, in coding assistants, and in claude.ai and 
 1. **Run `/ohara:init` in the project** from your coding assistant. It:
 
    - checks that the GitHub App is installed on the repository, and opens the app's settings on GitHub when it isn't, so you can add it. Ohara only reads the repository, and never writes to it;
-   - finds the rules and docs that apply to the project;
+   - finds the guidelines and docs that apply to the project;
    - adds the Ohara server to `.mcp.json`, so the whole team gets it;
-   - writes `.claude/rules/ohara.md`, which Claude Code loads like `CLAUDE.md` (other agents: a section of `AGENTS.md`), with those pages and the workflow;
+   - writes `.claude/rules/ohara.md`, which Claude Code loads like `CLAUDE.md` (other assistants: a section of `AGENTS.md`), with those pages and the workflow;
    - allows the read-only Ohara tools in `.claude/settings.json`, so only proposals ask for confirmation.
 
    Running it again is safe: it replaces its own earlier setup.
@@ -85,14 +85,14 @@ See [Code repositories](repositories/ohara/configure/code-repositories.md) for t
 
 ## Import existing documentation
 
-Ohara imports docs from Confluence, Jira, Google Drive, GitHub, files, and URLs, from a coding assistant or a chat app.
+Ohara imports docs from Confluence, Jira, Google Drive, or Markdown, from a coding assistant or a chat app.
 
 1. **Connect the tool that holds the docs,** such as Confluence or Google Drive, next to Ohara.
 2. **Ask for the import.** In Claude Code, run `/ohara:ingest` and name the sources. In claude.ai or ChatGPT, ask, for example: "Import the Engineering space from Confluence into Ohara."
 3. **Approve the plan.** The assistant maps what already exists and proposes a structure.
 4. **Review and merge the pull requests.** It opens one per folder or topic. Each lists its sources and the secrets and personal data it removed.
 
-Importing needs write access to the docs repository. See [Configure your AI assistant](documentation/configure-your-ai-assistant.md) to connect claude.ai, ChatGPT, or another chat app.
+Importing needs write access to the docs repository. See [Connect a chat app](documentation/configure-your-ai-assistant.md) to connect claude.ai, ChatGPT, or another chat app.
 
 ## About this site
 
@@ -100,10 +100,10 @@ This site is the Ohara project's own docs, served by Ohara. The folder tree is t
 
 | Folder | Holds |
 |---|---|
-| `guidelines/` | Engineering rules every project follows |
+| `guidelines/` | Engineering guidelines every project follows |
 | `repositories/ohara/` | Product docs, synced from the [ohara code repository](https://github.com/ntrossat/ohara) |
 | `design/` | Brand, style guide, UI kit, and design tokens |
-| `documentation/` | Step-by-step guides: install, deploy, connect agents and chat apps, import docs |
+| `documentation/` | Step-by-step guides: install, deploy, connect coding assistants and chat apps, import docs |
 | `references/` | Reference material, such as the FastAPI user guide |
 
 ## License

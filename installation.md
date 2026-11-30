@@ -1,6 +1,6 @@
 ---
 order: 1
-verified: 2026-11-26
+verified: 2026-11-30
 ---
 
 # Installation
@@ -12,7 +12,7 @@ Ohara runs as one Docker container. Setup takes about five minutes and happens i
 - Docker with Docker Compose.
 - A GitHub account or organization on github.com that owns the docs repository, and permission to create a GitHub App there.
 - A docs repository on GitHub. It can be empty: Ohara shows how to start.
-- For a team: an `https://` address that GitHub can reach. Without one, Ohara still runs on your computer, and updates when it restarts.
+- For a team: an `https://` address that GitHub can reach. Without one, Ohara still runs on your computer, and updates within 5 minutes.
 
 ## Start Ohara
 
@@ -60,7 +60,7 @@ The data volume keeps the settings, so there is no setup to redo.
 |---|---|
 | Follow the installation step by step | [Install Ohara](documentation/install-ohara.md) |
 | Run it on a server your team can reach | [Deploy to production](documentation/deploy.md) |
-| Use Ohara from Claude Code or another coding agent | [Connect your coding agent](documentation/connect-your-coding-agent.md) |
-| Ask questions from claude.ai, ChatGPT, or another chat app | [Configure your AI assistant](documentation/configure-your-ai-assistant.md) |
+| Use Ohara from Claude Code or another coding assistant | [Connect your coding assistant](documentation/connect-your-coding-agent.md) |
+| Ask questions from claude.ai, ChatGPT, or another chat app | [Connect a chat app](documentation/configure-your-ai-assistant.md) |
 | Bring in docs from other tools | [Import existing docs](documentation/import-existing-docs.md) |
 | Look up every setting, HTTPS, and paths | [Install reference](repositories/ohara/install/README.md) |
